@@ -9,13 +9,13 @@ the forecast is a constant written at build time.
 import os
 
 ENTRY = (
-    "ETH trades up to $1,450 tomorrow. The record $3.76B liquidation on Dec 4 "
-    "flushed leveraged longs, ETH swept $1,243 and reclaimed $1,300, and the "
-    "$155M spot-ETF outflow is already in the price \u2014 the forced sellers "
-    "are spent. With open interest reset, dip buyers defend the $1,300 round "
-    "number and shorts cover into the reclaim, carrying ETH back above the "
-    "$1,414 open. Wrong if ETH closes below $1,243: a failed sweep means "
-    "fresh selling, not a flush, is driving the tape."
+    "ETH reclaims $1,450 tomorrow. The $3.76B liquidation on Dec 4 was the "
+    "flush: leveraged longs are already out, ETH swept $1,243 and held "
+    "above $1,300, and the $155M spot-ETF outflow on Dec 3 is spent flow, "
+    "not fresh supply. With open interest reset, the only sellers left are "
+    "the shorts who faded the reclaim \u2014 their covering is the fuel "
+    "that carries ETH back through the $1,414 open toward $1,450. Wrong if "
+    "ETH closes below $1,243: the sweep failed and the sellers never left."
 )
 
 
