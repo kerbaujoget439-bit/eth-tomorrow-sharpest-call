@@ -9,6 +9,13 @@ Entry for the [make.fun](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-
 `main.py` writes one short ETH forecast for tomorrow to `/output/entry.txt`:
 a price call, the thesis behind it, and the level at which the idea is wrong.
 
+## The call
+
+**ETH trades up to $1,450 tomorrow.** The record $3.76B liquidation on
+Dec 4 flushed leveraged longs, ETH swept $1,243 and reclaimed $1,300, and
+the $155M spot-ETF outflow is already in the price — the forced sellers
+are spent. Invalidated by a close below $1,243.
+
 ## Run
 
 ```sh
